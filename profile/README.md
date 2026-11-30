@@ -6,7 +6,7 @@ Our primary mission is to reduce the barriers of entry into, and excellence adva
 
 We want to support your microbiome science through multiple mechanisms:
  - Consultation, via the [Microbiome Navigator](https://coms.osu.edu/microbiome-navigator)
- - Computational service, via [Microbiome Platform workflows (documentation)](https://github.com/OSU-CoMS/microbiome-platform-workflows/)
+ - Computational service, via [Microbiome Platform data analysis](https://coms.osu.edu/microbiome-data-analysis), applying centralized and reproducible [workflows (documentation)](https://github.com/OSU-CoMS/microbiome-platform-workflows/)
  - Computational resources, via [Microbiome Platform bioinformatics resources (documentation)](https://github.com/OSU-CoMS/microbiome-platform-resources) made available on [Ohio Supercomputer Center](https://www.osc.edu/)
  - Hands-on support, via [Bioinformatics Helpline](https://coms.osu.edu/microbiome-bioinformatics-helpline)
  - Coursework, including [vetted curricula](https://coms.osu.edu/curriculum) and [ESGP microbiome specialization](https://coms.osu.edu/new-microbiome-sciences-specialization-environmental-sciences-graduate-program)
