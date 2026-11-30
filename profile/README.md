@@ -1,6 +1,10 @@
 ## Hi there 👋
 
 <!--
+Let's migrate information to here?
+-->
+
+<!--
 
 **Here are some ideas to get you started:**
 
