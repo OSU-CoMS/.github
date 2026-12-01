@@ -1,5 +1,7 @@
 # The Ohio State University Center of Microbiome Science (CoMS) Microbiome Platform (MP)
 
+![logo](CMS-Horiz-RGBHEX.jpg)
+
 The Ohio State University [Center of Microbiome Science (CoMS)](https://coms.osu.edu/) is a research resource for anyone (trainees, staff, faculty, etc.) interested in microbiome science at any stage ( technical training, grant prep, experimental design, data analysis, etc.) in any system (human, soil, water, etc.). 
 We are primarily focused and localized among OSU's institutes and centers, colleges and departments, and faculty, but have much larger domestic and international collaborative networks and impacts, and are always open to working with external partners.
 Our primary mission is to reduce the barriers of entry into, and excellence advancing, microbiome science by integrating existing expertise, training new experts, and centralizing costly resources.
@@ -13,6 +15,8 @@ We want to support your microbiome science through multiple mechanisms:
  - Self-guided learning, via [various webinar series](https://coms.osu.edu/webinars)
 
 See [About CoMS](https://coms.osu.edu/about-coms-0) for more information.
+
+<br>
 
 ![banner](banner_for_linkedinv8pattern.png)
 
